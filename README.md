@@ -25,11 +25,11 @@ Catches a coding agent that says it's done when the checks are stale or never ra
 </tr>
 <tr>
 <td valign="top">
-<a href="https://github.com/davesanvil/wardkey"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/davesanvil/wardkey/main/assets/banner-dark.svg"><img src="https://raw.githubusercontent.com/davesanvil/wardkey/main/assets/banner-light.svg" width="100%" alt="wardkey"></picture></a><br>
+<a href="https://github.com/davesanvil/wardkey"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/davesanvil/wardkey/main/docs/banner-dark.svg"><img src="https://raw.githubusercontent.com/davesanvil/wardkey/main/docs/banner-light.svg" width="100%" alt="wardkey"></picture></a><br>
 Lets a remote agent use the read-only MCP tools you picked, and nothing else.
 </td>
 <td valign="top">
-<a href="https://github.com/davesanvil/datumlock"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/davesanvil/datumlock/main/assets/banner-dark.svg"><img src="https://raw.githubusercontent.com/davesanvil/datumlock/main/assets/banner-light.svg" width="100%" alt="datumlock"></picture></a><br>
+<a href="https://github.com/davesanvil/datumlock"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/davesanvil/datumlock/main/docs/banner-dark.svg"><img src="https://raw.githubusercontent.com/davesanvil/datumlock/main/docs/banner-light.svg" width="100%" alt="datumlock"></picture></a><br>
 Measures an <code>.stl</code> file and fails the part before you print it.
 </td>
 </tr>
