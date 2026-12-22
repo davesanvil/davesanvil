@@ -20,7 +20,7 @@ Shows a reviewer which lines of a change make a passing build mean less.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/davesanvil/coldanvil"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/davesanvil/coldanvil/main/assets/banner-dark.svg"><img src="https://raw.githubusercontent.com/davesanvil/coldanvil/main/assets/banner-light.svg" width="100%" alt="coldanvil"></picture></a><br>
-Catches a coding agent that says it's done when the checks are stale or never ran.
+Helps catch a coding agent that says it's done when the checks are stale or never ran.
 </td>
 </tr>
 <tr>
@@ -34,13 +34,9 @@ Measures an <code>.stl</code> file and fails the part before you print it.
 </td>
 </tr>
 <tr>
-<td valign="top">
-<a href="https://github.com/davesanvil/agent-governance-kit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/davesanvil/agent-governance-kit/main/assets/banner-dark.png"><img src="https://raw.githubusercontent.com/davesanvil/agent-governance-kit/main/assets/banner-light.png" width="100%" alt="agent-governance-kit"></picture></a><br>
-Reference code for reviews, reports and rollbacks you can trust.
-</td>
-<td valign="top">
-<a href="https://github.com/davesanvil/proofforge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proofforge-dark.svg"><img src="assets/proofforge-light.svg" width="100%" alt="ProofForge"></picture></a><br>
-A CAD workshop where an agent can't release a part that failed inspection.
+<td colspan="2" align="center">
+<a href="https://github.com/davesanvil/agent-governance-kit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/davesanvil/agent-governance-kit/main/assets/banner-dark.png"><img src="https://raw.githubusercontent.com/davesanvil/agent-governance-kit/main/assets/banner-light.png" width="50%" alt="agent-governance-kit"></picture></a><br>
+Reference code for reviews, reports and rollbacks.
 </td>
 </tr>
 </table>
@@ -58,7 +54,7 @@ The long version is [The Cold Anvil Charter](https://github.com/davesanvil/colda
 
 ## Upstream field notes
 
-- **OpenClaw** [#186981](https://github.com/openclaw/openclaw/issues/186981) and [#191119](https://github.com/openclaw/openclaw/issues/191119): a fixed 5 s reload cutoff that left orphaned index databases, and a 330 s gateway hang on shutdown.
+- **OpenClaw** [#186981](https://github.com/openclaw/openclaw/issues/186981) and [#191119](https://github.com/openclaw/openclaw/issues/191119): plugin reloads that failed on a fixed 5 s cutoff while memory was indexing, since fixed upstream, and a 330 s gateway hang on shutdown.
 - **llama.cpp** [#32353](https://github.com/ggml-org/llama.cpp/issues/32353): a Vulkan FlashAttention crash, reproduced on an RX 9070 XT across six controlled runs.
 - **Antigravity CLI** [#1740](https://github.com/google-antigravity/antigravity-cli/issues/1740): MCP tools dropped without a message when their names pass 64 characters.
 
